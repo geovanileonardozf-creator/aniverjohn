@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(135deg, #4b0082, #ffcc00); /* Roxo → Amarelo */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.info {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  pointer-events: none;
+  text-shadow: 0 0 10px #ffcc00, 0 0 20px #4b0082;
+}
